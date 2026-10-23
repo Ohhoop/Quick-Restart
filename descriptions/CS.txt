@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 Přidává na obrazovku smrti panel Quick Restart, který vás dostane zpět do hry výrazně rychleji než běžný postup.
 Dvě možnosti: restartovat v novém světě nebo se znovu objevit ve stejném světě, obě obnovují vaši původní postavu.
@@ -18,7 +18,7 @@ Pokud místo Quick Restart zvolíte "Pokračovat s novou postavou", tato nová p
 
 Pokud tento mod povolíte uprostřed rozehrané hry, tlačítka Quick Restart budou vypnutá, protože žádná data postavy nebyla uložena - ukládají se při vytvoření postavy. Jednou dejte "Pokračovat s novou postavou" a Quick Restart bude dostupný od vaší příští smrti.
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 Tlačítko s kostkou na panelu Quick Restart otevře okno Možnosti randomizéru. Každou kategorii lze nastavit na Ponechat (znovu aplikuje vaši uloženou postavu) nebo Náhodně:
 - Pohlaví: vylosuje pohlaví; vše přenositelné ze vzhledu zůstane zachováno
@@ -35,7 +35,7 @@ Pouze Nový svět:
 - Nastavení sandboxu: zcela náhodně změní všechno ostatní, zombie se řídí možností Zombie. Je to OPRAVDU náhodné a svět může být extrémní nebo sotva hratelný. Byli jste varováni... dvakrát, je tu i varovné okno.
 - Nastavení sandboxu modů: zcela náhodně změní sandboxové možnosti přidané vašimi ostatními mody (zobrazuje se jen tehdy, když alespoň jeden aktivní mod přidává sandboxové možnosti)
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restart se dotýká mnoha herních mechanik. Čte a přepisuje:
 - Vytvoření postavy: jméno, pohlaví, povolání a vlastnosti
@@ -52,7 +52,7 @@ Mod, který změní jednu z těchto mechanik způsobem, jaký Quick Restart neo�
 
 Modované předměty, které nelze zachytit, se jednoduše přeskočí: při Quick Restart se znovu neaplikují, všechno ostatní by se aplikovat mělo.
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 Hra neuvolní všechnu svou paměť, když se svět znovu načte. Je to problém enginu: děje se to s tímto modem i bez něj, ale časté restarty ho zviditelní rychleji.
 
@@ -68,7 +68,7 @@ Tip: Čím víc zombie máte, tím dřív budete muset hru restartovat, takže n
 
 Snad to The Indie Stone brzy opraví a budu moct tohle všechno odstranit, ale do té doby je to to nejlepší, co jsem dokázal udělat pro zmírnění! Dejte mi vědět, jak to funguje.
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: Odstranil jsi běžné možnosti po smrti?
 A: Ne, všechny tam pořád jsou. Quick Restart dokonce odstraňuje vanilla prodlevu, takže se objeví okamžitě místo pomalého prolínání.
@@ -101,7 +101,7 @@ Mod je dostupný ve 29 jazycích.
 
 Jakoukoli zpětnou vazbu klidně napište do komentářů.
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

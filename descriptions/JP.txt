@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 死亡画面にQuick Restartパネルを追加して、通常のプロセスよりもはるかに速くゲームに戻れるようにします。
 2つのオプション：新しい世界でリスタートするか、同じ世界にリスポーンするか。どちらも元のキャラクターを復元します。
@@ -18,7 +18,7 @@ Quick Restartの代わりに「新しいキャラクターで続ける」を選�
 
 既存のセーブの途中でこのModを有効にした場合、Quick Restartボタンは無効になります。キャラクターデータが保存されていないためです（キャラクター作成時に保存されます）。一度「新しいキャラクターで続ける」を行えば、次の死亡からQuick Restartが利用可能になります。
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 Quick Restartパネルのサイコロボタンでランダマイザーオプションウィンドウを開きます。各カテゴリは維持（保存したキャラクターを再適用）またはランダムに設定できます：
 - 性別：性別をランダムに決定します。外見で引き継げるものは維持されます
@@ -35,7 +35,7 @@ Quick Restartパネルのサイコロボタンでランダマイザーオプシ�
 - サンドボックス設定：その他すべてを完全にランダム化します。ゾンビはゾンビオプションに従います。これは本当にランダムで、ワールドは非常に極端またはほぼプレイ不可能になる可能性があります。警告は2回しました。警告ポップアップもありますからね。
 - Modサンドボックス設定：他のModが追加したサンドボックスオプションを完全にランダム化します（サンドボックスオプションを追加する有効なModが少なくとも1つある場合にのみ表示されます）
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restartは多くのゲーム機構に触れます。以下を読み取り、書き換えます：
 - キャラクター作成：名前、性別、職業、特性
@@ -52,7 +52,7 @@ Quick Restartが想定しない方法でこれらの機構の1つを変更する
 
 キャプチャできないModアイテムは単にスキップされます：Quick Restartで再適用されず、その他すべては適用されるはずです。
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 ゲームはワールドが再読み込みされるときにすべてのメモリを解放しません。これはエンジンの問題です：このModの有無にかかわらず発生しますが、頻繁なリスタートによって早く表面化します。
 
@@ -68,7 +68,7 @@ Quick Restartはこれをあなたの代わりに見守ります：
 
 The Indie Stoneが早く修正してくれて、これを全部削除できることを願っていますが、それまでの間、これが緩和のためにできた最善策です！使い心地をぜひ教えてください。
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: マルチプレイでも使えますか？
 A: はい、同じワールドのQuick Restartはマルチプレイで機能します。新しい世界のQuick Restartはシングルプレイ専用で、画面分割でも無効です。（他の人がプレイしているワールドを削除したくないですよね？...そうですよね？）
@@ -83,7 +83,7 @@ A: セーブの途中でModを有効にしたためキャラクターデータ�
 
 コメント欄でご意見をお聞かせください。
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 Thêm bảng Quick Restart vào màn hình tử vong, giúp bạn quay lại trò chơi nhanh hơn đáng kể so với quy trình thông thường.
 Hai lựa chọn: bắt đầu lại trong một thế giới mới hoặc hồi sinh trong cùng thế giới, cả hai đều khôi phục nhân vật gốc của bạn.
@@ -18,7 +18,7 @@ Nếu bạn chọn "Tiếp tục với nhân vật mới" thay vì dùng Quick R
 
 Nếu bật mod này giữa chừng một bản lưu, các nút Quick Restart sẽ bị vô hiệu hóa vì chưa có dữ liệu nhân vật nào được lưu (dữ liệu được lưu khi tạo nhân vật). Chọn "Tiếp tục với nhân vật mới" một lần và Quick Restart sẽ dùng được từ lần chết tiếp theo.
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 Nút xúc xắc trên bảng Quick Restart mở cửa sổ Tùy chọn ngẫu nhiên. Mỗi mục có thể đặt là Giữ nguyên (áp dụng lại nhân vật đã lưu) hoặc Ngẫu nhiên:
 - Giới tính: chọn ngẫu nhiên giới tính; phần ngoại hình nào chuyển được thì được giữ lại
@@ -35,7 +35,7 @@ Chỉ với Thế giới mới:
 - Cài đặt sandbox: ngẫu nhiên hóa hoàn toàn mọi thứ còn lại, zombie tuân theo tùy chọn Zombie. Nó THẬT SỰ ngẫu nhiên và thế giới có thể trở nên cực đoan hoặc gần như không chơi nổi. Bạn đã được cảnh báo... hai lần, còn có cả cửa sổ cảnh báo nữa.
 - Cài đặt sandbox của mod: ngẫu nhiên hóa hoàn toàn các tùy chọn sandbox do các mod khác của bạn thêm vào (chỉ hiện khi có ít nhất một mod đang bật thêm tùy chọn sandbox)
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restart can thiệp vào rất nhiều cơ chế của trò chơi. Nó đọc và ghi lại:
 - Tạo nhân vật: tên, giới tính, nghề nghiệp và đặc điểm
@@ -52,7 +52,7 @@ Một mod thay đổi một trong các cơ chế này theo cách mà Quick Resta
 
 Các vật phẩm mod không thể ghi lại sẽ đơn giản được bỏ qua: chúng sẽ không được áp dụng lại khi Quick Restart, còn mọi thứ khác thì sẽ được áp dụng.
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 Trò chơi không giải phóng toàn bộ bộ nhớ khi tải lại một thế giới. Đây là lỗi của engine: nó xảy ra dù có hay không có mod này, nhưng khởi động lại thường xuyên khiến nó lộ ra nhanh hơn.
 
@@ -68,7 +68,7 @@ Mẹo: Càng nhiều zombie, bạn càng phải khởi động lại trò chơi 
 
 Hy vọng The Indie Stone sẽ sớm sửa lỗi này để tôi có thể gỡ phần này đi, nhưng trong lúc chờ đợi, đây là cách tốt nhất tôi có thể làm để giảm thiểu nó! Hãy cho tôi biết cảm nhận của bạn.
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: Mod có hoạt động trong chế độ nhiều người chơi không?
 A: Có, Quick Restart cùng thế giới hoạt động trong chế độ nhiều người chơi. Quick Restart thế giới mới chỉ dành cho chơi đơn và cũng bị tắt khi chia đôi màn hình. (Bạn đâu muốn xóa thế giới mà mọi người khác đang chơi!... Đúng không?)
@@ -83,7 +83,7 @@ Mod có sẵn bằng 29 ngôn ngữ.
 
 Cứ thoải mái để lại mọi góp ý trong phần bình luận.
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

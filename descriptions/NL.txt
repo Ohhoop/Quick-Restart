@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 Voegt een Quick Restart-paneel toe aan het doodsscherm dat je aanzienlijk sneller terug in het spel brengt dan de normale procedure.
 Twee opties: opnieuw beginnen in een nieuwe wereld of respawnen in dezelfde, beide met herstel van je oorspronkelijke personage.
@@ -18,7 +18,7 @@ Als je kiest voor "Doorgaan met een nieuw personage" in plaats van Quick Restart
 
 Als deze mod midden in een save wordt ingeschakeld, zijn de Quick Restart-knoppen uitgeschakeld, omdat er geen personagegegevens zijn opgeslagen (dat gebeurt bij het aanmaken van het personage). Kies één keer "Doorgaan met een nieuw personage" en Quick Restart is beschikbaar vanaf je volgende dood.
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 Een dobbelsteenknop op het Quick Restart-paneel opent het venster Willekeuropties. Elke categorie kan op Behouden (je opgeslagen personage opnieuw toepassen) of Willekeurig worden gezet:
 - Geslacht: gooit een geslacht; alles wat van je uiterlijk overdraagbaar is, blijft behouden
@@ -35,7 +35,7 @@ Alleen Nieuwe wereld:
 - Sandbox-instellingen: maakt al het andere volledig willekeurig, zombies volgen de optie Zombies. Het is ECHT willekeurig en de wereld kan extreem of nauwelijks speelbaar uitvallen. Je bent gewaarschuwd... twee keer, er komt ook een waarschuwingsvenster.
 - Mod-sandbox-instellingen: maakt de sandbox-opties van je andere mods volledig willekeurig (alleen zichtbaar als minstens één actieve mod sandbox-opties toevoegt)
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restart raakt veel spelmechanieken. Het leest en herschrijft:
 - Personage aanmaken: naam, geslacht, beroep en eigenschappen
@@ -52,7 +52,7 @@ Een mod die een van deze mechanieken verandert op een manier die Quick Restart n
 
 Gemodde items die niet kunnen worden vastgelegd, worden gewoon overgeslagen: ze worden bij Quick Restart niet opnieuw toegepast, al het andere zou dat wel moeten.
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 Het spel geeft niet al zijn geheugen vrij wanneer een wereld opnieuw wordt geladen. Dit is een engineprobleem: het gebeurt met of zonder deze mod, maar door vaak te herstarten komt het sneller aan het licht.
 
@@ -68,7 +68,7 @@ Tip: Hoe meer zombies je hebt, hoe sneller je je spel moet herstarten, dus houd 
 
 Hopelijk lost The Indie Stone dit snel op en kan ik dit weghalen, maar tot die tijd is dit het beste wat ik kon doen om het te beperken! Laat me weten hoe het aanvoelt.
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: Heb je de normale doodsopties verwijderd?
 A: Nee, ze zijn er allemaal nog. Quick Restart haalt zelfs de vanilla-vertraging weg, zodat ze meteen verschijnen in plaats van langzaam in te faden.
@@ -101,7 +101,7 @@ De mod is beschikbaar in 29 talen.
 
 Deel gerust je feedback in de reacties.
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

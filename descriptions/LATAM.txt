@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 Agrega un panel Quick Restart en la pantalla de muerte que te regresa al juego mucho más rápido que el proceso normal.
 Dos opciones: reiniciar en un MUNDO NUEVO o reaparecer en el MISMO MUNDO, ambas restaurando tu personaje original.
@@ -18,7 +18,7 @@ Si eliges "Continuar con personaje nuevo" en lugar de usar Quick Restart, ese pe
 
 Si activas este mod a mitad de una partida, los botones Quick Restart estarán desactivados porque no se guardaron datos del personaje, ya que se guardan al crearlo. Elige una vez "Continuar con personaje nuevo" y Quick Restart estará disponible a partir de tu próxima muerte.
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 Un botón de dado en el panel Quick Restart abre la ventana OPCIONES DE ALEATORIZACIÓN. Cada categoría se puede poner en Mantener (vuelve a aplicar tu personaje guardado) o Aleatorio:
 - Género: sortea un género; se conserva todo lo que se pueda transferir de la apariencia
@@ -35,7 +35,7 @@ Solo MUNDO NUEVO:
 - Ajustes sandbox: vuelve totalmente aleatorio todo lo demás, los zombis siguen la opción Zombis. Es REALMENTE aleatorio y el mundo puede quedar extremo o casi injugable. Quedas advertido... dos veces, también hay un popup de advertencia.
 - Ajustes sandbox de mods: vuelve totalmente aleatorias las opciones sandbox que agregan tus otros mods (solo aparece si al menos un mod activo agrega opciones sandbox)
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restart toca muchas mecánicas del juego. Lee y reescribe:
 - Creación de personaje: nombre, género, profesión y rasgos
@@ -52,7 +52,7 @@ Un mod que cambie una de estas mecánicas de una forma que Quick Restart no espe
 
 Los objetos de mods que no se pueden guardar simplemente se omiten: no se volverán a aplicar en Quick Restart, todo lo demás sí debería.
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 El juego no libera toda su memoria cuando se recarga un mundo. Es un problema del motor: pasa con o sin este mod, pero los reinicios frecuentes hacen que aparezca antes.
 
@@ -68,7 +68,7 @@ Consejo: entre más zombis tengas, más pronto tendrás que reiniciar el juego, 
 
 Ojalá The Indie Stone lo arregle pronto y pueda quitar todo esto, pero mientras tanto, ¡es lo mejor que pude hacer para mitigarlo! Cuéntame qué te parece.
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: ¿Quitaste las opciones de muerte normales?
 A: No, siguen todas ahí. Quick Restart incluso quita el retraso vanilla, así que aparecen de inmediato en lugar de ir apareciendo lentamente.
@@ -101,7 +101,7 @@ El mod está disponible en 29 idiomas.
 
 Siéntete libre de dejar cualquier comentario en la sección de comentarios.
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

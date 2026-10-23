@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 Legger til et Quick Restart-panel på dødsskjermen som får deg tilbake i spillet betydelig raskere enn den vanlige prosessen.
 To valg: Start på nytt i en ny verden eller gjenoppstå i den samme, begge gjenoppretter den opprinnelige karakteren din.
@@ -18,7 +18,7 @@ Hvis du velger "Fortsett med en ny karakter" i stedet for Quick Restart, blir de
 
 Hvis modden aktiveres midt i et lagret spill, er Quick Restart-knappene deaktivert, siden ingen karakterdata er lagret (de lagres ved karakteropprettelsen). Velg "Fortsett med en ny karakter" én gang, så er Quick Restart tilgjengelig fra neste gang du dør.
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 En terningknapp på Quick Restart-panelet åpner vinduet Tilfeldighetsvalg. Hver kategori kan settes til Behold (bruk den lagrede karakteren på nytt) eller Tilfeldig:
 - Kjønn: trekker et kjønn; alt som kan overføres fra utseendet ditt, beholdes
@@ -35,7 +35,7 @@ Kun Ny verden:
 - Sandbox-innstillinger: gjør alt annet helt tilfeldig, zombiene følger Zombier-valget. Det er VIRKELIG tilfeldig, og verdenen kan bli ekstrem eller knapt spillbar. Du er advart... to ganger, det kommer også et varselvindu.
 - Mod-sandbox-innstillinger: gjør sandbox-innstillingene fra de andre moddene dine helt tilfeldige (vises bare når minst én aktiv mod legger til sandbox-innstillinger)
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restart berører mange spillmekanikker. Den leser og skriver om:
 - Karakteropprettelse: navn, kjønn, yrke og egenskaper
@@ -52,7 +52,7 @@ En mod som endrer en av disse mekanikkene på en måte Quick Restart ikke forven
 
 Moddede gjenstander som ikke kan lagres, hoppes rett og slett over: de brukes ikke på nytt ved Quick Restart, men alt annet skal bli det.
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 Spillet frigjør ikke alt minnet sitt når en verden lastes inn på nytt. Dette er et motorproblem: det skjer med eller uten denne modden, men hyppige omstarter gjør at det viser seg raskere.
 
@@ -68,7 +68,7 @@ Tips: Jo flere zombier du har, desto raskere må du starte spillet på nytt, så
 
 Forhåpentligvis fikser The Indie Stone dette snart, så jeg kan fjerne det, men i mellomtiden er dette det beste jeg fikk til for å begrense det! Si gjerne fra hvordan det føles.
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: Har du fjernet de vanlige dødsvalgene?
 A: Nei, de er der fortsatt alle sammen. Quick Restart fjerner til og med vanilla-forsinkelsen, så de vises med en gang i stedet for å tones sakte inn.
@@ -104,7 +104,7 @@ Modden er tilgjengelig på 29 språk.
 
 Del gjerne tilbakemeldingene dine i kommentarfeltet.
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

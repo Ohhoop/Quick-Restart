@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 Adds a Quick Restart panel on the death screen that gets you back into the game significantly faster than the normal process.
 Two options: Restart in a fresh world or respawn in the same one, both restoring your original character.
@@ -18,7 +18,7 @@ If you choose to "Continue with a new character" instead of using Quick Restart,
 
 If this mod is enabled mid-save, the Quick Restart buttons will be disabled since no character data was saved, as it is saved on character creation. "Continue with a new character" once and Quick Restart will be available from your next death on.
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 A dice button on the Quick Restart panel opens the Randomizer Options window. Each category can be set to Keep (reapply your saved character) or Random:
 - Gender: rolls a gender; anything transferable from your appearance is kept
@@ -35,7 +35,7 @@ Fresh World only:
 - Sandbox settings: fully randomizes everything else, zombies follow the Zombies option. It is REALLY random and the world can turn out extreme or barely playable. You have been warned... twice, there is a warning popup too.
 - Mod sandbox settings: fully randomizes the sandbox options added by your other mods (only shown when at least one active mod adds sandbox options)
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restart touches a lot of game mechanics. It reads and rewrites:
 - Character creation: name, gender, occupation and traits
@@ -52,7 +52,7 @@ A mod that changes one of these mechanics in a way Quick Restart does not expect
 
 Modded items that cannot be captured are simply skipped: they will not be reapplied on Quick Restart, everything else should be.
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 The game does not release all of its memory when a world is reloaded. This is an engine issue: it happens with or without this mod, but frequent restarts make it show up faster.
 
@@ -68,7 +68,7 @@ Tip: The more zombies you have, the quicker you'll have to restart your game, so
 
 Hopefully The Indie Stone will fix this quickly and I'll be able to remove this, but in the meantime, it's the best I could do to mitigate it! Please let me know how it feels.
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: Did you remove the normal death options?
 A: No, they are all still there. Quick Restart even removes the vanilla delay, so they appear right away instead of slowly fading in.
@@ -104,7 +104,7 @@ The mod is available in 29 languages.
 
 Feel free to provide any feedback you may have in the comment section.
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

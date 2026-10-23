@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 Lisää kuolemaruutuun Quick Restart -paneelin, joka vie sinut takaisin peliin huomattavasti tavallista nopeammin.
 Kaksi vaihtoehtoa: aloita alusta uudessa maailmassa tai herää henkiin samassa, kumpikin palauttaa alkuperäisen hahmosi.
@@ -18,7 +18,7 @@ Jos valitset Quick Restartin sijaan "Jatka uudella hahmolla", tästä uudesta ha
 
 Jos modi otetaan käyttöön kesken tallennuksen, Quick Restart -painikkeet ovat pois käytöstä, koska hahmotietoja ei ole tallennettu (ne tallennetaan hahmon luonnissa). Valitse kerran "Jatka uudella hahmolla", niin Quick Restart on käytettävissä seuraavasta kuolemastasi alkaen.
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 Quick Restart -paneelin noppapainike avaa Satunnaistusasetukset-ikkunan. Jokaisen kategorian voi asettaa tilaan Säilytä (tallennettu hahmo palautetaan) tai Satunnainen:
 - Sukupuoli: arpoo sukupuolen; kaikki ulkonäöstä siirrettävissä oleva säilyy
@@ -35,7 +35,7 @@ Vain Uusi maailma:
 - Sandbox-asetukset: satunnaistaa kaiken muun täysin, zombit noudattavat Zombit-valintaa. Se on OIKEASTI satunnaista, ja maailmasta voi tulla äärimmäinen tai tuskin pelattava. Sinua on varoitettu... kahdesti, sillä myös varoitusikkuna ponnahtaa esiin.
 - Modien sandbox-asetukset: satunnaistaa täysin muiden modiesi lisäämät sandbox-asetukset (näkyy vain, kun vähintään yksi aktiivinen modi lisää sandbox-asetuksia)
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restart koskee moniin pelimekaniikkoihin. Se lukee ja kirjoittaa uudelleen:
 - Hahmonluonti: nimi, sukupuoli, ammatti ja ominaisuudet
@@ -52,7 +52,7 @@ Modi, joka muuttaa jotakin näistä mekaniikoista tavalla, jota Quick Restart ei
 
 Modatut esineet, joita ei voida tallentaa, yksinkertaisesti ohitetaan: niitä ei palauteta Quick Restartissa, mutta kaiken muun pitäisi palautua.
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 Peli ei vapauta kaikkea muistiaan, kun maailma ladataan uudelleen. Tämä on pelimoottorin ongelma: se tapahtuu tämän modin kanssa tai ilman, mutta toistuvat uudelleenkäynnistykset tuovat sen esiin nopeammin.
 
@@ -68,7 +68,7 @@ Vinkki: Mitä enemmän zombeja sinulla on, sitä nopeammin joudut käynnistämä
 
 Toivottavasti The Indie Stone korjaa tämän pian ja voin poistaa tämän, mutta siihen asti tämä on parasta, mitä pystyin tekemään sen lieventämiseksi! Kerro, miltä se tuntuu.
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: Poistitko tavalliset kuolemavaihtoehdot?
 A: En, ne ovat kaikki yhä paikallaan. Quick Restart jopa poistaa pelin oman viiveen, joten ne näkyvät heti sen sijaan, että häivyttyisivät hitaasti esiin.
@@ -104,7 +104,7 @@ Modi on saatavilla 29 kielellä.
 
 Kerro palautteesi kommenttiosiossa.
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

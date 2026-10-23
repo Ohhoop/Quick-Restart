@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/Pu2nMwd.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/idea.gif[/img]
 
 在死亡畫面加入 Quick Restart 面板，讓你比一般流程更快重新回到遊戲。
 兩個選項：在全新世界重新開始，或在同一個世界重生，兩者都會還原你的原始角色。
@@ -18,7 +18,7 @@
 
 如果在存檔進行途中才啟用此模組，Quick Restart 按鈕會被停用，因為角色資料是在建立角色時儲存的，目前沒有任何資料。執行一次「以新角色繼續」，從下一次死亡開始就能使用 Quick Restart。
 
-[img]https://i.imgur.com/gqWYFPL.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/random.gif[/img]
 
 Quick Restart 面板上的骰子按鈕會開啟隨機化選項視窗。每個類別都可設為保留（重新套用你儲存的角色）或隨機：
 - 性別：隨機決定性別；外觀中可沿用的部分會保留
@@ -35,7 +35,7 @@ Quick Restart 面板上的骰子按鈕會開啟隨機化選項視窗。每個類
 - 沙盒設定：完全隨機化其餘所有設定，殭屍則依照殭屍選項。這是「真的」隨機，世界可能變得極端或幾乎無法遊玩。我已經警告過你了……兩次，還會跳出警告視窗。
 - 模組沙盒設定：完全隨機化其他模組新增的沙盒選項（僅在至少一個啟用的模組有新增沙盒選項時顯示）
 
-[img]https://i.imgur.com/Y6jzQpX.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/compat.png[/img]
 
 Quick Restart 會碰到許多遊戲機制。它會讀取並改寫：
 - 角色建立：名字、性別、職業與特質
@@ -52,7 +52,7 @@ Quick Restart 會碰到許多遊戲機制。它會讀取並改寫：
 
 無法擷取的模組物品會直接略過：Quick Restart 時不會重新套用它們，其餘的都應該會套用。
 
-[img]https://i.imgur.com/HQ2KJLs.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
 
 遊戲在重新載入世界時不會釋放全部記憶體。這是引擎的問題：不論有沒有這個模組都會發生，但頻繁重啟會讓它更快浮現。
 
@@ -68,7 +68,7 @@ Quick Restart 會幫你留意：
 
 希望 The Indie Stone 能盡快修好這個問題，讓我可以把這部分拿掉，但在那之前，這是我能做到最好的緩解方式！請告訴我使用起來的感覺。
 
-[img]https://i.imgur.com/f9qefDM.png[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
 
 Q: 你把一般的死亡選項拿掉了嗎？
 A: 沒有，它們都還在。Quick Restart 甚至移除了原版的延遲，讓它們立刻出現，而不是慢慢淡入。
@@ -104,7 +104,7 @@ A: 不會。新世界會產生一個全新的世界作為獨立存檔。之前�
 
 歡迎在留言區分享任何意見回饋。
 
-[img]https://i.imgur.com/lja52Fs.gif[/img]
+[img]https://ohhoop.github.io/Quick-Restart/i/footer.gif[/img]
 
 Workshop ID: 3699503439
 Mod ID: QuickRestart

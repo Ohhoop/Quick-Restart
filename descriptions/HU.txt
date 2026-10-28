@@ -52,23 +52,10 @@ Egy mod, amely ezen mechanikák egyikét a Quick Restart számára váratlan mó
 
 A nem rögzíthető modolt tárgyakat a mod egyszerűen kihagyja: ezeket a Quick Restart nem alkalmazza újra, minden mást igen.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-A játék nem szabadítja fel az összes memóriáját, amikor egy világ újratöltődik. Ez motorhiba: a moddal és nélküle is előfordul, de a gyakori újraindítások hamarabb előhozzák.
-
-A Quick Restart figyel erre helyetted:
-- Megbecsüli, hány újraindítás van hátra, mielőtt a játéknak elfogy a memóriája.
-- Ha ez a szám alacsony, figyelmeztetés jelenik meg, amikor a Quick Restartot használod, játék közben soha.
-- Ekkor bezárhatod a játékot (az új világ magától betöltődik, amint újraindítod), vagy bezárás nélkül folytathatod.
-- A becslés idővel magától igazodik a gépedhez és a modlistádhoz.
-
-Ha nem azonnal, hanem később indítod újra a játékot, a főmenüben egy ablak megkérdezi, hogy még mindig szeretnéd-e azt a függőben lévő új világot.
-
-Tipp: minél több zombid van, annál hamarabb kell újraindítanod a játékot, ezt tartsd észben a következő játékod beállításakor!
-
-Remélhetőleg a The Indie Stone hamar kijavítja ezt, és eltávolíthatom ezt a funkciót, de addig is ez a legjobb, amit tenni tudtam az enyhítésére! Kérlek, jelezd, milyennek érzed.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Működik a 42.22-es builddel?
+A: Igen. A 42.21-es és a 42.22-es verzióval is működik.
 
 Q: Eltávolítottad a szokásos halál utáni lehetőségeket?
 A: Nem, mind megvannak. A Quick Restart még a vanilla késleltetést is eltávolítja, így azonnal megjelennek, lassú előtűnés helyett.
@@ -84,9 +71,6 @@ A: Írj a Bugs beszélgetésbe a modlistáddal és annak leírásával, mi tört
 
 Q: Újrakezdhetek a főmenüből / halál nélkül?
 A: Kézzel nem, a panel csak a halálképernyőn létezik. A főmenü csak egy olyan új világot folytat, amely a játék bezárásakor még függőben volt. Ha most haraptak meg, élvezd az utolsó pillanataidat.
-
-Q: Szeretném megtartani a képességszintjeimet és az XP-t halál után, meg tudja ezt csinálni?
-A: Nem, ez pont az ellentéte annak, amire ez a mod való. De dolgozom egy Quick Respawn nevű változaton, amely pontosan ezt fogja tenni, figyeld a híreket.
 
 Q: Miért szürkék a Quick Restart gombok?
 A: Vagy a modot egy folyamatban lévő mentésnél kapcsoltad be, így nem rögzült karakteradat (ez a karakter létrehozásakor történik), vagy túl gyorsan haltál meg ahhoz, hogy a rögzítés befejeződjön (ez közvetlenül a megjelenés után fut le). Válaszd egyszer a "Folytatás új karakterrel" lehetőséget, és a gombok a következő halálodtól működni fognak. Ha ez ismétlődik, komoly inkompatibilitás lehet egy másik moddal, kérlek, jelezd!

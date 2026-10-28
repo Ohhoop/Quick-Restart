@@ -52,23 +52,10 @@ En mod som ändrar någon av dessa mekaniker på ett sätt som Quick Restart int
 
 Moddade föremål som inte kan sparas hoppas helt enkelt över: de tillämpas inte igen vid Quick Restart, men allt annat bör göra det.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Spelet frigör inte allt sitt minne när en värld laddas om. Det är ett problem i motorn: det händer med eller utan det här moddet, men täta omstarter gör att det märks snabbare.
-
-Quick Restart håller koll på det åt dig:
-- Det uppskattar hur många omstarter som återstår innan spelet får slut på minne.
-- När antalet blir lågt visas en varning i samma stund som du använder Quick Restart, aldrig under spelandet.
-- Du kan då stänga spelet (den nya världen laddas av sig själv så snart du startar det igen) eller fortsätta utan att stänga.
-- Uppskattningen kalibrerar sig själv efter din dator och din modlista med tiden.
-
-Om du startar spelet igen senare i stället för direkt frågar en ruta i huvudmenyn om du fortfarande vill ha den väntande nya världen.
-
-Tips: Ju fler zombier du har, desto snabbare måste du starta om spelet, så tänk på det när du ställer in nästa runda!
-
-Förhoppningsvis fixar The Indie Stone det här snart så att jag kan ta bort det, men under tiden är det det bästa jag kunde göra för att mildra det! Berätta gärna hur det känns.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Fungerar det med build 42.22?
+A: Ja. Det fungerar med 42.21 och 42.22.
 
 Q: Har du tagit bort de vanliga dödsalternativen?
 A: Nej, de finns kvar allihop. Quick Restart tar till och med bort vanilla-fördröjningen, så de visas direkt i stället för att långsamt tonas in.
@@ -90,9 +77,6 @@ A: Ja. Tärningsknappen låter dig ställa in varje kategori (kön, utseende, na
 
 Q: Kan jag starta om från huvudmenyn / utan att dö?
 A: Inte manuellt, panelen finns bara på dödsskärmen. Huvudmenyn återupptar bara en ny värld som fortfarande väntade när spelet stängdes. Om du precis blev biten, njut av dina sista ögonblick.
-
-Q: Jag vill behålla mina färdighetsnivåer och min XP efter döden, kan det här göra det?
-A: Nej, det är motsatsen till vad det här moddet är till för. Men jag arbetar på en variant som heter Quick Respawn som ska göra precis det, håll utkik.
 
 Q: Varför är Quick Restart-knapparna utgråade?
 A: Antingen aktiverades moddet mitt i ett sparat spel, så inga karaktärsdata sparades (det sker när karaktären skapas), eller så dog du för snabbt för att sparandet skulle hinna bli klart (det körs strax efter spawn). Välj "Fortsätt med en ny karaktär" en gång, så fungerar knapparna från och med nästa död. Om det fortsätter hända kan det finnas en allvarlig inkompatibilitet med en annan mod, säg gärna till!

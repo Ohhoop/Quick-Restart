@@ -52,23 +52,10 @@ En mod som endrer en av disse mekanikkene på en måte Quick Restart ikke forven
 
 Moddede gjenstander som ikke kan lagres, hoppes rett og slett over: de brukes ikke på nytt ved Quick Restart, men alt annet skal bli det.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Spillet frigjør ikke alt minnet sitt når en verden lastes inn på nytt. Dette er et motorproblem: det skjer med eller uten denne modden, men hyppige omstarter gjør at det viser seg raskere.
-
-Quick Restart holder et øye med det for deg:
-- Den anslår hvor mange omstarter som gjenstår før spillet går tom for minne.
-- Når tallet blir lavt, vises en advarsel i det øyeblikket du bruker Quick Restart, aldri mens du spiller.
-- Du kan da lukke spillet (den nye verdenen lastes inn av seg selv så snart du starter det igjen) eller fortsette uten å lukke.
-- Anslaget kalibrerer seg selv etter maskinen og modlisten din over tid.
-
-Hvis du starter spillet igjen senere i stedet for med en gang, spør et vindu i hovedmenyen om du fortsatt vil ha den ventende nye verdenen.
-
-Tips: Jo flere zombier du har, desto raskere må du starte spillet på nytt, så husk det når du setter opp neste runde!
-
-Forhåpentligvis fikser The Indie Stone dette snart, så jeg kan fjerne det, men i mellomtiden er dette det beste jeg fikk til for å begrense det! Si gjerne fra hvordan det føles.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Fungerer det med build 42.22?
+A: Ja. Det fungerer med 42.21 og 42.22.
 
 Q: Har du fjernet de vanlige dødsvalgene?
 A: Nei, de er der fortsatt alle sammen. Quick Restart fjerner til og med vanilla-forsinkelsen, så de vises med en gang i stedet for å tones sakte inn.
@@ -90,9 +77,6 @@ A: Ja. Terningknappen lar deg sette hver kategori (kjønn, utseende, navn, yrke,
 
 Q: Kan jeg starte på nytt fra hovedmenyen / uten å dø?
 A: Ikke manuelt, panelet finnes bare på dødsskjermen. Hovedmenyen gjenopptar bare en ny verden som fortsatt ventet da spillet ble lukket. Hvis du nettopp ble bitt, nyt de siste øyeblikkene dine.
-
-Q: Jeg vil beholde ferdighetsnivåene og XP-en min etter døden, kan den gjøre det?
-A: Nei, det er det motsatte av hva denne modden er til. Men jeg jobber med en variant kalt Quick Respawn som skal gjøre akkurat det, følg med.
 
 Q: Hvorfor er Quick Restart-knappene grå?
 A: Enten ble modden aktivert midt i et lagret spill, slik at ingen karakterdata ble lagret (det skjer ved karakteropprettelsen), eller du døde for raskt til at lagringen rakk å bli ferdig (den kjører kort tid etter spawn). Velg "Fortsett med en ny karakter" én gang, så fungerer knappene fra neste gang du dør. Hvis dette fortsetter å skje, kan det være en alvorlig inkompatibilitet med en annen mod, si gjerne fra!

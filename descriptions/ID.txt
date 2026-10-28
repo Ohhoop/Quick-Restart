@@ -52,23 +52,10 @@ Mod yang mengubah salah satu mekanik ini dengan cara yang tidak diduga Quick Res
 
 Item mod yang tidak bisa direkam akan dilewati saja: item itu tidak diterapkan ulang saat Quick Restart, tetapi semua yang lain seharusnya diterapkan.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Permainan tidak melepaskan seluruh memorinya saat dunia dimuat ulang. Ini masalah mesin game: terjadi dengan atau tanpa mod ini, tetapi restart yang sering membuatnya muncul lebih cepat.
-
-Quick Restart memantaunya untukmu:
-- Mod ini memperkirakan berapa kali restart tersisa sebelum memori permainan habis.
-- Saat angkanya rendah, peringatan muncul ketika kamu memakai Quick Restart, tidak pernah saat bermain.
-- Kamu lalu bisa menutup permainan (dunia baru akan dimuat sendiri begitu kamu membukanya lagi) atau lanjut tanpa menutup.
-- Perkiraan ini menyesuaikan diri dengan komputer dan daftar modmu seiring waktu.
-
-Jika kamu membuka permainan lagi nanti, bukan langsung, sebuah prompt di menu utama akan menanyakan apakah kamu masih ingin dunia baru yang tertunda itu.
-
-Tips: Semakin banyak zombie, semakin cepat kamu harus me-restart permainan, jadi ingat hal ini saat menyiapkan permainan berikutnya!
-
-Semoga The Indie Stone segera memperbaikinya dan saya bisa menghapus fitur ini, tetapi sementara itu, inilah yang terbaik yang bisa saya lakukan untuk menguranginya! Beri tahu saya bagaimana rasanya.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Apakah berfungsi di build 42.22?
+A: Ya. Berfungsi di 42.21 dan 42.22.
 
 Q: Apakah opsi kematian normal dihapus?
 A: Tidak, semuanya masih ada. Quick Restart bahkan menghapus jeda vanilla, jadi opsi itu langsung muncul alih-alih perlahan memudar masuk.
@@ -90,9 +77,6 @@ A: Bisa. Tombol dadu memungkinkanmu mengatur setiap kategori (jenis kelamin, pen
 
 Q: Bisakah saya restart dari menu utama / tanpa mati?
 A: Tidak secara manual, panel ini hanya ada di layar kematian. Menu utama hanya melanjutkan dunia baru yang masih tertunda saat permainan ditutup. Jika kamu baru saja digigit, nikmati saat-saat terakhirmu.
-
-Q: Saya ingin mempertahankan level keterampilan dan XP setelah mati, bisakah mod ini melakukannya?
-A: Tidak, itu kebalikan dari tujuan mod ini. Tetapi saya sedang mengerjakan varian bernama Quick Respawn yang akan melakukan persis itu, nantikan.
 
 Q: Kenapa tombol Quick Restart berwarna abu-abu?
 A: Entah mod diaktifkan di tengah save sehingga tidak ada data karakter yang direkam (perekaman terjadi saat pembuatan karakter), atau kamu mati terlalu cepat sebelum perekaman selesai (berjalan sesaat setelah muncul). Pilih "Lanjutkan dengan karakter baru" sekali dan tombolnya akan berfungsi sejak kematian berikutnya. Jika ini terus terjadi, mungkin ada ketidakcocokan serius dengan mod lain, tolong beri tahu saya!

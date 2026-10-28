@@ -52,23 +52,10 @@ Un mod que cambie una de estas mecánicas de una manera que Quick Restart no esp
 
 Los objetos de mods que no se pueden capturar simplemente se omiten: no se reaplicarán en Quick Restart, todo lo demás sí debería.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-El juego no libera toda su memoria cuando se recarga un mundo. Es un problema del motor: ocurre con o sin este mod, pero los reinicios frecuentes hacen que se manifieste antes.
-
-Quick Restart lo vigila por ti:
-- Estima cuántos reinicios quedan antes de que el juego se quede sin memoria.
-- Cuando ese número baja, se muestra una advertencia en el momento en que usas Quick Restart, nunca durante la partida.
-- Puedes entonces cerrar el juego (el mundo nuevo se cargará solo en cuanto lo vuelvas a abrir) o continuar sin cerrar.
-- La estimación se calibra sola con el tiempo según tu máquina y tu lista de mods.
-
-Si vuelves a abrir el juego más tarde en vez de enseguida, una ventana en el menú principal te preguntará si todavía quieres ese mundo nuevo pendiente.
-
-Consejo: cuantos más zombis tengas, antes tendrás que reiniciar el juego, ¡así que tenlo en cuenta al preparar tu próxima partida!
-
-Con suerte The Indie Stone lo arreglará pronto y podré quitar todo esto, pero mientras tanto, ¡es lo mejor que pude hacer para mitigarlo! Dime qué te parece.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: ¿Funciona con la build 42.22?
+A: Sí. Funciona con la 42.21 y la 42.22.
 
 Q: ¿Quitaste las opciones de muerte normales?
 A: No, siguen todas ahí. Quick Restart incluso elimina el retraso vanilla, así que aparecen de inmediato en lugar de aparecer lentamente con un fundido.
@@ -87,9 +74,6 @@ A: Sí. El botón de dado permite poner cada categoría (sexo, apariencia, nombr
 
 Q: ¿Puedo reiniciar desde el menú principal / sin morir?
 A: Manualmente no, el panel solo vive en la pantalla de muerte. El menú principal solo retoma un mundo nuevo que seguía pendiente cuando se cerró el juego. Si te acaban de morder, disfruta tus últimos momentos.
-
-Q: Quiero conservar mis niveles de habilidad y mi XP después de morir, ¿este mod puede hacer eso?
-A: No, es lo contrario de para lo que existe este mod. Pero estoy trabajando en una variante llamada Quick Respawn que hará exactamente eso, estate atento.
 
 Q: ¿Por qué los botones de Quick Restart están en gris?
 A: O bien el mod se activó a mitad de una partida, así que no se capturaron datos del personaje (se hace al crear el personaje), o bien moriste demasiado rápido para que la captura terminara (se ejecuta momentos después de aparecer). Haz una vez "Continuar con nuevo personaje" y los botones funcionarán a partir de tu próxima muerte. Si esto sigue pasando, puede haber una incompatibilidad importante con otro mod, ¡avísame!

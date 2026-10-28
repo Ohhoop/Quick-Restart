@@ -52,23 +52,10 @@ Mod, który zmienia jedną z tych mechanik w sposób, jakiego Quick Restart się
 
 Przedmioty z modów, których nie da się zapisać, są po prostu pomijane: nie zostaną przywrócone przy Quick Restart, cała reszta powinna.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Gra nie zwalnia całej pamięci, gdy świat jest wczytywany ponownie. To problem silnika: występuje z tym modem i bez niego, ale częste restarty sprawiają, że ujawnia się szybciej.
-
-Quick Restart pilnuje tego za ciebie:
-- Szacuje, ile restartów zostało, zanim grze zabraknie pamięci.
-- Gdy ta liczba spada, ostrzeżenie pojawia się w chwili użycia Quick Restart, nigdy w trakcie gry.
-- Możesz wtedy zamknąć grę (nowy świat wczyta się sam, gdy tylko ją ponownie uruchomisz) albo kontynuować bez zamykania.
-- Szacunek z czasem sam dopasowuje się do twojego komputera i listy modów.
-
-Jeśli uruchomisz grę później, a nie od razu, okno w menu głównym zapyta, czy nadal chcesz ten oczekujący nowy świat.
-
-Wskazówka: im więcej masz zombie, tym szybciej będziesz musiał zrestartować grę, pamiętaj o tym, konfigurując kolejną rozgrywkę!
-
-Mam nadzieję, że The Indie Stone szybko to naprawi i będę mógł to usunąć, ale na razie to najlepsze, co mogłem zrobić, żeby złagodzić problem! Daj znać, jak się sprawdza.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Czy działa z buildem 42.22?
+A: Tak. Działa z wersjami 42.21 i 42.22.
 
 Q: Czy usunąłeś zwykłe opcje po śmierci?
 A: Nie, wszystkie nadal tam są. Quick Restart usuwa nawet opóźnienie z wersji vanilla, więc pojawiają się od razu, zamiast powoli się wyłaniać.
@@ -90,9 +77,6 @@ A: Tak. Przycisk z kostką pozwala niezależnie ustawić każdą kategorię (pł
 
 Q: Czy mogę zrestartować z menu głównego / bez umierania?
 A: Nie ręcznie, panel istnieje tylko na ekranie śmierci. Menu główne jedynie wznowi nowy świat, który wciąż oczekiwał w chwili zamknięcia gry. Jeśli właśnie zostałeś ugryziony, ciesz się ostatnimi chwilami.
-
-Q: Chcę zachować poziomy umiejętności i XP po śmierci, czy ten mod to potrafi?
-A: Nie, to dokładne przeciwieństwo celu tego moda. Ale pracuję nad wariantem o nazwie Quick Respawn, który będzie robił właśnie to, bądź na bieżąco.
 
 Q: Dlaczego przyciski Quick Restart są wyszarzone?
 A: Albo mod został włączony w trakcie rozgrywki, więc nie zapisano żadnych danych postaci (dzieje się to przy tworzeniu postaci), albo zginąłeś zbyt szybko, by zapis się zakończył (odbywa się chwilę po pojawieniu się w świecie). Użyj raz "Kontynuuj z nową postacią", a przyciski zadziałają od następnej śmierci. Jeśli to się powtarza, może chodzić o poważną niekompatybilność z innym modem, daj mi znać!

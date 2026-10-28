@@ -52,23 +52,10 @@ En mod, der ændrer en af disse mekanikker på en måde, Quick Restart ikke forv
 
 Moddede genstande, der ikke kan gemmes, springes simpelthen over: de genanvendes ikke ved Quick Restart, men alt andet bør blive det.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Spillet frigiver ikke al sin hukommelse, når en verden genindlæses. Det er et problem i motoren: det sker med eller uden denne mod, men hyppige genstarter får det til at vise sig hurtigere.
-
-Quick Restart holder øje med det for dig:
-- Den anslår, hvor mange genstarter der er tilbage, før spillet løber tør for hukommelse.
-- Når tallet bliver lavt, vises en advarsel i det øjeblik, du bruger Quick Restart, aldrig under spillet.
-- Du kan derefter lukke spillet (den nye verden indlæses af sig selv, så snart du starter det igen) eller fortsætte uden at lukke.
-- Estimatet kalibrerer sig selv efter din maskine og din modliste over tid.
-
-Hvis du starter spillet igen senere i stedet for med det samme, spørger en boks i hovedmenuen, om du stadig vil have den ventende nye verden.
-
-Tip: Jo flere zombier du har, jo hurtigere skal du genstarte dit spil, så husk det, når du sætter din næste runde op!
-
-Forhåbentlig retter The Indie Stone det snart, så jeg kan fjerne dette, men indtil da er det det bedste, jeg kunne gøre for at afbøde det! Fortæl mig gerne, hvordan det føles.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Virker det med build 42.22?
+A: Ja. Det virker med 42.21 og 42.22.
 
 Q: Har du fjernet de normale dødsmuligheder?
 A: Nej, de er der alle stadig. Quick Restart fjerner endda vanilla-forsinkelsen, så de vises med det samme i stedet for langsomt at tone frem.
@@ -90,9 +77,6 @@ A: Ja. Terningknappen lader dig sætte hver kategori (køn, udseende, navn, erhv
 
 Q: Kan jeg genstarte fra hovedmenuen / uden at dø?
 A: Ikke manuelt, panelet findes kun på dødsskærmen. Hovedmenuen genoptager kun en ny verden, der stadig ventede, da spillet blev lukket. Hvis du lige er blevet bidt, så nyd dine sidste øjeblikke.
-
-Q: Jeg vil beholde mine færdighedsniveauer og min XP efter døden, kan den det?
-A: Nej, det er det modsatte af, hvad denne mod er til. Men jeg arbejder på en variant kaldet Quick Respawn, der vil gøre præcis det, så hold øje.
 
 Q: Hvorfor er Quick Restart-knapperne grå?
 A: Enten blev modden aktiveret midt i et gemt spil, så der ikke blev gemt nogen karakterdata (det sker ved karakteroprettelsen), eller du døde for hurtigt til, at lagringen kunne blive færdig (den kører kort efter spawn). Vælg "Fortsæt med en ny karakter" én gang, så virker knapperne fra din næste død. Hvis det bliver ved med at ske, kan der være en alvorlig inkompatibilitet med en anden mod, så sig endelig til!

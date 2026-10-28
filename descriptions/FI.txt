@@ -52,23 +52,10 @@ Modi, joka muuttaa jotakin näistä mekaniikoista tavalla, jota Quick Restart ei
 
 Modatut esineet, joita ei voida tallentaa, yksinkertaisesti ohitetaan: niitä ei palauteta Quick Restartissa, mutta kaiken muun pitäisi palautua.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Peli ei vapauta kaikkea muistiaan, kun maailma ladataan uudelleen. Tämä on pelimoottorin ongelma: se tapahtuu tämän modin kanssa tai ilman, mutta toistuvat uudelleenkäynnistykset tuovat sen esiin nopeammin.
-
-Quick Restart pitää sitä silmällä puolestasi:
-- Se arvioi, montako uudelleenkäynnistystä on jäljellä ennen kuin pelistä loppuu muisti.
-- Kun määrä käy vähiin, varoitus näytetään sillä hetkellä, kun käytät Quick Restartia, ei koskaan pelaamisen aikana.
-- Voit silloin sulkea pelin (uusi maailma latautuu itsestään heti, kun käynnistät pelin uudelleen) tai jatkaa sulkematta.
-- Arvio kalibroituu ajan myötä koneesi ja modilistasi mukaan.
-
-Jos käynnistät pelin uudelleen vasta myöhemmin, päävalikossa kysytään, haluatko vielä odottavan uuden maailman.
-
-Vinkki: Mitä enemmän zombeja sinulla on, sitä nopeammin joudut käynnistämään pelin uudelleen, joten pidä se mielessä seuraavaa kierrosta asettaessasi!
-
-Toivottavasti The Indie Stone korjaa tämän pian ja voin poistaa tämän, mutta siihen asti tämä on parasta, mitä pystyin tekemään sen lieventämiseksi! Kerro, miltä se tuntuu.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Toimiiko se buildissa 42.22?
+A: Kyllä. Se toimii versioissa 42.21 ja 42.22.
 
 Q: Poistitko tavalliset kuolemavaihtoehdot?
 A: En, ne ovat kaikki yhä paikallaan. Quick Restart jopa poistaa pelin oman viiveen, joten ne näkyvät heti sen sijaan, että häivyttyisivät hitaasti esiin.
@@ -90,9 +77,6 @@ A: Kyllä. Noppapainikkeella voit asettaa jokaisen kategorian (sukupuoli, ulkon�
 
 Q: Voinko aloittaa alusta päävalikosta / kuolematta?
 A: En manuaalisesti, paneeli on vain kuolemaruudussa. Päävalikko jatkaa ainoastaan uutta maailmaa, joka oli vielä odottamassa pelin sulkeutuessa. Jos sinua juuri purtiin, nauti viimeisistä hetkistäsi.
-
-Q: Haluan säilyttää taitotasoni ja XP:ni kuoleman jälkeen, onnistuuko se tällä?
-A: Ei, se on juuri päinvastaista kuin mihin tämä modi on tarkoitettu. Työstän kuitenkin Quick Respawn -nimistä versiota, joka tekee juuri sen, pysy kuulolla.
 
 Q: Miksi Quick Restart -painikkeet ovat harmaina?
 A: Joko modi otettiin käyttöön kesken tallennuksen, jolloin hahmotietoja ei tallennettu (se tapahtuu hahmon luonnissa), tai kuolit liian nopeasti, jotta tallennus ehtisi valmistua (se tapahtuu hetki syntymisen jälkeen). Valitse kerran "Jatka uudella hahmolla", niin painikkeet toimivat seuraavasta kuolemastasi alkaen. Jos tämä toistuu, kyseessä voi olla merkittävä yhteensopimattomuus toisen modin kanssa, kerro siitä minulle!

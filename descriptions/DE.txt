@@ -52,23 +52,10 @@ Ein Mod, der eine dieser Mechaniken auf eine Weise ändert, die Quick Restart ni
 
 Mod-Gegenstände, die nicht erfasst werden können, werden einfach übersprungen: Sie werden beim Quick Restart nicht erneut angewendet, alles andere sollte es werden.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Das Spiel gibt nicht seinen gesamten Speicher frei, wenn eine Welt neu geladen wird. Das ist ein Engine-Problem: Es tritt mit oder ohne diesen Mod auf, aber häufige Neustarts machen es schneller sichtbar.
-
-Quick Restart behält es für dich im Auge:
-- Es schätzt, wie viele Neustarts verbleiben, bevor dem Spiel der Speicher ausgeht.
-- Wenn diese Zahl niedrig wird, erscheint eine Warnung in dem Moment, in dem du Quick Restart benutzt, niemals während des Spielens.
-- Du kannst dann das Spiel schließen (die neue Welt lädt von selbst, sobald du es wieder startest) oder ohne Schließen weitermachen.
-- Die Schätzung kalibriert sich mit der Zeit selbst auf deine Maschine und deine Modliste.
-
-Wenn du das Spiel später statt sofort wieder startest, fragt dich ein Fenster im Hauptmenü, ob du diese wartende neue Welt noch willst.
-
-Tipp: Je mehr Zombies du hast, desto schneller musst du dein Spiel neu starten, also behalte das im Hinterkopf, wenn du deinen nächsten Durchlauf einrichtest!
-
-Hoffentlich behebt The Indie Stone das bald und ich kann all das entfernen, aber bis dahin ist es das Beste, was ich tun konnte, um es abzumildern! Lass mich wissen, wie es sich anfühlt.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Funktioniert es mit Build 42.22?
+A: Ja. Es funktioniert mit 42.21 und 42.22.
 
 Q: Hast du die normalen Todesoptionen entfernt?
 A: Nein, sie sind alle noch da. Quick Restart entfernt sogar die Vanilla-Verzögerung, sodass sie sofort erscheinen, statt langsam einzublenden.
@@ -84,9 +71,6 @@ A: Poste sie im Kommentarbereich, ich lese alles. Keine Versprechen, aber gute I
 
 Q: Kann ich aus dem Hauptmenü / ohne zu sterben neu starten?
 A: Nicht manuell, das Panel existiert nur auf dem Todesbildschirm. Das Hauptmenü setzt nur eine neue Welt fort, die beim Schließen des Spiels noch ausstand. Wenn du gerade gebissen wurdest, genieße deine letzten Momente.
-
-Q: Ich möchte meine Skill-Level und XP nach dem Tod behalten, kann der Mod das?
-A: Nein, das ist das Gegenteil von dem, wofür dieser Mod da ist. Aber ich arbeite an einer Variante namens Quick Respawn, die genau das tun wird, bleib dran.
 
 Q: Warum sind die Quick Restart-Schaltflächen ausgegraut?
 A: Entweder wurde der Mod mitten in einem Spielstand aktiviert, sodass keine Charakterdaten erfasst wurden (das passiert bei der Charaktererstellung), oder du bist zu schnell gestorben, bevor die Erfassung abgeschlossen war (sie läuft kurz nach dem Spawnen). Wähle einmal "Mit neuem Charakter fortfahren" und die Schaltflächen funktionieren ab deinem nächsten Tod. Wenn das immer wieder passiert, gibt es vielleicht eine gravierende Inkompatibilität mit einem anderen Mod, bitte sag mir Bescheid!

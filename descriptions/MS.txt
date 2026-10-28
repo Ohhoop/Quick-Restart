@@ -52,23 +52,10 @@ Mod yang mengubah salah satu mekanik ini dengan cara yang tidak dijangka oleh Qu
 
 Item mod yang tidak dapat dirakam hanya dilangkau: item itu tidak akan digunakan semula semasa Quick Restart, tetapi yang lain sepatutnya digunakan.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Permainan tidak melepaskan semua memorinya apabila dunia dimuat semula. Ini masalah enjin: ia berlaku dengan atau tanpa mod ini, tetapi mula semula yang kerap membuatkannya muncul lebih cepat.
-
-Quick Restart memantaunya untuk anda:
-- Ia menganggarkan berapa kali mula semula yang tinggal sebelum memori permainan habis.
-- Apabila jumlahnya rendah, amaran dipaparkan ketika anda menggunakan Quick Restart, tidak pernah semasa bermain.
-- Anda kemudian boleh menutup permainan (dunia baharu akan dimuatkan sendiri sebaik sahaja anda melancarkannya semula) atau teruskan tanpa menutup.
-- Anggaran ini menyesuaikan diri dengan komputer dan senarai mod anda dari semasa ke semasa.
-
-Jika anda melancarkan permainan semula kemudian dan bukannya serta-merta, satu gesaan di menu utama akan bertanya sama ada anda masih mahukan dunia baharu yang tertangguh itu.
-
-Tip: Lebih banyak zombi, lebih cepat anda perlu memulakan semula permainan, jadi ingat perkara ini semasa menyediakan permainan seterusnya!
-
-Harapnya The Indie Stone akan membaikinya dengan segera dan saya boleh membuang ciri ini, tetapi buat masa ini, inilah yang terbaik yang mampu saya lakukan untuk mengurangkannya! Beritahu saya bagaimana rasanya.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Adakah ia berfungsi dengan build 42.22?
+A: Ya. Ia berfungsi dengan 42.21 dan 42.22.
 
 Q: Adakah pilihan kematian biasa dibuang?
 A: Tidak, semuanya masih ada. Quick Restart malah membuang kelewatan vanilla, jadi pilihan itu terus muncul dan bukannya perlahan-lahan pudar masuk.
@@ -87,9 +74,6 @@ A: Boleh. Butang dadu membolehkan anda menetapkan setiap kategori (jantina, pena
 
 Q: Bolehkah saya mula semula dari menu utama / tanpa mati?
 A: Tidak secara manual, panel ini hanya wujud pada skrin kematian. Menu utama hanya menyambung dunia baharu yang masih tertangguh semasa permainan ditutup. Jika anda baru digigit, nikmati saat-saat terakhir anda.
-
-Q: Saya mahu mengekalkan tahap kemahiran dan XP selepas mati, bolehkah mod ini melakukannya?
-A: Tidak, itu bertentangan dengan tujuan mod ini. Tetapi saya sedang membangunkan varian bernama Quick Respawn yang akan melakukan perkara itu, nantikan.
 
 Q: Kenapa butang Quick Restart berwarna kelabu?
 A: Sama ada mod diaktifkan di tengah-tengah simpanan, jadi tiada data watak dirakam (ia berlaku semasa penciptaan watak), atau anda mati terlalu cepat sebelum rakaman selesai (ia berjalan sejurus selepas muncul). Pilih "Teruskan dengan watak baharu" sekali dan butang akan berfungsi mulai kematian seterusnya. Jika ini terus berlaku, mungkin ada ketidakserasian serius dengan mod lain, sila beritahu saya!

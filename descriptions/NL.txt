@@ -52,23 +52,10 @@ Een mod die een van deze mechanieken verandert op een manier die Quick Restart n
 
 Gemodde items die niet kunnen worden vastgelegd, worden gewoon overgeslagen: ze worden bij Quick Restart niet opnieuw toegepast, al het andere zou dat wel moeten.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Het spel geeft niet al zijn geheugen vrij wanneer een wereld opnieuw wordt geladen. Dit is een engineprobleem: het gebeurt met of zonder deze mod, maar door vaak te herstarten komt het sneller aan het licht.
-
-Quick Restart houdt het voor je in de gaten:
-- Het schat hoeveel herstarts er nog over zijn voordat het spel zonder geheugen komt te zitten.
-- Wordt dat aantal laag, dan verschijnt er een waarschuwing op het moment dat je Quick Restart gebruikt, nooit tijdens het spelen.
-- Je kunt dan het spel afsluiten (de nieuwe wereld laadt vanzelf zodra je het weer start) of doorgaan zonder af te sluiten.
-- De schatting kalibreert zich na verloop van tijd op je computer en je modlijst.
-
-Start je het spel later opnieuw in plaats van meteen, dan vraagt een venster in het hoofdmenu of je die wachtende nieuwe wereld nog wilt.
-
-Tip: Hoe meer zombies je hebt, hoe sneller je je spel moet herstarten, dus houd daar rekening mee bij het instellen van je volgende run!
-
-Hopelijk lost The Indie Stone dit snel op en kan ik dit weghalen, maar tot die tijd is dit het beste wat ik kon doen om het te beperken! Laat me weten hoe het aanvoelt.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Werkt het met build 42.22?
+A: Ja. Het werkt met 42.21 en 42.22.
 
 Q: Heb je de normale doodsopties verwijderd?
 A: Nee, ze zijn er allemaal nog. Quick Restart haalt zelfs de vanilla-vertraging weg, zodat ze meteen verschijnen in plaats van langzaam in te faden.
@@ -87,9 +74,6 @@ A: Plaats het in de reacties, ik lees alles. Geen beloftes, maar goede ideeën b
 
 Q: Kan ik herstarten vanuit het hoofdmenu / zonder dood te gaan?
 A: Niet handmatig, het paneel bestaat alleen op het doodsscherm. Het hoofdmenu hervat alleen een nieuwe wereld die nog klaarstond toen het spel werd afgesloten. Ben je net gebeten, geniet dan van je laatste momenten.
-
-Q: Ik wil mijn vaardigheidsniveaus en XP behouden na mijn dood, kan dat hiermee?
-A: Nee, dat is precies het tegenovergestelde van waar deze mod voor is. Maar ik werk aan een variant genaamd Quick Respawn die precies dat zal doen, blijf op de hoogte.
 
 Q: Waarom zijn de Quick Restart-knoppen grijs?
 A: Ofwel is de mod midden in een save ingeschakeld, waardoor er geen personagegegevens zijn vastgelegd (dat gebeurt bij het aanmaken van het personage), ofwel stierf je te snel om het vastleggen te laten voltooien (dat gebeurt kort na het spawnen). Kies één keer "Doorgaan met een nieuw personage" en de knoppen werken vanaf je volgende dood. Blijft dit gebeuren, dan is er mogelijk een ernstige incompatibiliteit met een andere mod, laat het me weten!

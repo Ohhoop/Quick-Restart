@@ -52,23 +52,10 @@ Bu mekaniklerden birini Quick Restart'ın beklemediği şekilde değiştiren bir
 
 Kaydedilemeyen modlu eşyalar basitçe atlanır: Quick Restart'ta yeniden uygulanmazlar, geri kalan her şey uygulanmalıdır.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Oyun, bir dünya yeniden yüklendiğinde belleğinin tamamını serbest bırakmaz. Bu bir motor sorunudur: bu modla ya da mod olmadan yaşanır, ancak sık yeniden başlatmalar daha çabuk ortaya çıkmasına neden olur.
-
-Quick Restart bunu sizin için takip eder:
-- Oyunun belleği tükenmeden önce kaç yeniden başlatma kaldığını tahmin eder.
-- Bu sayı azaldığında, uyarı Quick Restart'ı kullandığınız anda gösterilir, asla oynanış sırasında değil.
-- Ardından oyunu kapatabilir (yeni dünya oyunu tekrar başlattığınız anda kendiliğinden yüklenir) ya da kapatmadan devam edebilirsiniz.
-- Tahmin zamanla bilgisayarınıza ve mod listenize göre kendini ayarlar.
-
-Oyunu hemen değil de daha sonra başlatırsanız, ana menüdeki bir pencere bekleyen o yeni dünyayı hâlâ isteyip istemediğinizi sorar.
-
-İpucu: Ne kadar çok zombi olursa, oyunu o kadar çabuk yeniden başlatmanız gerekir, bir sonraki oyununuzu ayarlarken bunu aklınızda tutun!
-
-Umarım The Indie Stone bunu kısa sürede düzeltir ve ben de bunu kaldırabilirim, ama o zamana kadar bunu hafifletmek için yapabileceğimin en iyisi bu! Lütfen nasıl hissettirdiğini bana bildirin.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: 42.22 sürümüyle çalışıyor mu?
+A: Evet. 42.21 ve 42.22 ile çalışıyor.
 
 Q: Normal ölüm seçeneklerini kaldırdın mı?
 A: Hayır, hepsi hâlâ orada. Quick Restart vanilla gecikmeyi bile kaldırır, böylece yavaşça belirmek yerine hemen görünürler.
@@ -84,9 +71,6 @@ A: Mod listeniz ve olanların açıklamasıyla birlikte Bugs tartışmasına bir
 
 Q: Ana menüden / ölmeden yeniden başlatabilir miyim?
 A: Elle değil, panel yalnızca ölüm ekranında bulunur. Ana menü yalnızca oyun kapandığında hâlâ bekleyen bir yeni dünyayı sürdürür. Az önce ısırıldıysanız, son anlarınızın tadını çıkarın.
-
-Q: Öldükten sonra beceri seviyelerimi ve XP'mi korumak istiyorum, bu mod bunu yapabilir mi?
-A: Hayır, bu modun amacının tam tersi. Ama tam olarak bunu yapacak Quick Respawn adlı bir varyant üzerinde çalışıyorum, takipte kalın.
 
 Q: Quick Restart düğmeleri neden gri?
 A: Ya mod bir kaydın ortasında etkinleştirildi ve bu yüzden karakter verisi kaydedilmedi (karakter oluşturulurken yapılır), ya da kayıt tamamlanamadan çok hızlı öldünüz (doğduktan hemen sonra çalışır). Bir kez "Yeni bir karakterle devam et" seçin, düğmeler bir sonraki ölümünüzden itibaren çalışır. Bu sürekli oluyorsa başka bir modla ciddi bir uyumsuzluk olabilir, lütfen bana bildirin!

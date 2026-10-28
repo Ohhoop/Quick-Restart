@@ -52,23 +52,10 @@ A mod that changes one of these mechanics in a way Quick Restart does not expect
 
 Modded items that cannot be captured are simply skipped: they will not be reapplied on Quick Restart, everything else should be.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-The game does not release all of its memory when a world is reloaded. This is an engine issue: it happens with or without this mod, but frequent restarts make it show up faster.
-
-Quick Restart keeps an eye on it for you:
-- It estimates how many restarts remain before the game runs out of memory.
-- When that gets low, a warning shows at the moment you use Quick Restart, never during gameplay.
-- You can then close the game (the fresh world will load on its own as soon as you relaunch it) or continue without closing.
-- The estimate calibrates itself to your machine and mod list over time.
-
-If you relaunch the game later instead of right away, a prompt at the main menu asks whether you still want that pending fresh world.
-
-Tip: The more zombies you have, the quicker you'll have to restart your game, so keep that in mind while setting up your next run!
-
-Hopefully The Indie Stone will fix this quickly and I'll be able to remove this, but in the meantime, it's the best I could do to mitigate it! Please let me know how it feels.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Does it work with build 42.22?
+A: Yes. It works with 42.21 and 42.22.
 
 Q: Did you remove the normal death options?
 A: No, they are all still there. Quick Restart even removes the vanilla delay, so they appear right away instead of slowly fading in.
@@ -90,9 +77,6 @@ A: Yes. The dice button lets you set each category (gender, appearance, name, oc
 
 Q: Can I restart from the main menu / without dying?
 A: Not manually, the panel only lives on the death screen. The main menu will only resume a fresh world that was still pending when the game closed. If you just got bitten, enjoy your last moments.
-
-Q: I want to keep my skill levels and XP after dying, can this do that?
-A: No, that is the opposite of what this mod is for. But I am working on a variant called Quick Respawn that will do exactly that, stay tuned.
 
 Q: Why are the Quick Restart buttons greyed out?
 A: Either the mod was enabled mid-save, so no character data was captured (it happens at character creation), or you died too fast for the capture to complete (it runs moments after spawning). "Continue with a new character" once and the buttons will work from your next death on. If this keeps happening, there may be an important incompatibility with another mod, please let me know!

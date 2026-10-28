@@ -52,23 +52,10 @@ Một mod thay đổi một trong các cơ chế này theo cách mà Quick Resta
 
 Các vật phẩm mod không thể ghi lại sẽ đơn giản được bỏ qua: chúng sẽ không được áp dụng lại khi Quick Restart, còn mọi thứ khác thì sẽ được áp dụng.
 
-[img]https://ohhoop.github.io/Quick-Restart/i/memory.png[/img]
-
-Trò chơi không giải phóng toàn bộ bộ nhớ khi tải lại một thế giới. Đây là lỗi của engine: nó xảy ra dù có hay không có mod này, nhưng khởi động lại thường xuyên khiến nó lộ ra nhanh hơn.
-
-Quick Restart theo dõi việc này giúp bạn:
-- Nó ước tính còn bao nhiêu lần khởi động lại trước khi trò chơi hết bộ nhớ.
-- Khi con số đó thấp, một cảnh báo sẽ hiện ra lúc bạn dùng Quick Restart, không bao giờ trong lúc đang chơi.
-- Khi đó bạn có thể đóng trò chơi (thế giới mới sẽ tự tải ngay khi bạn mở lại) hoặc tiếp tục mà không đóng.
-- Ước tính tự hiệu chỉnh theo máy và danh sách mod của bạn theo thời gian.
-
-Nếu bạn mở lại trò chơi sau đó thay vì ngay lập tức, một hộp thoại ở menu chính sẽ hỏi bạn có còn muốn thế giới mới đang chờ đó không.
-
-Mẹo: Càng nhiều zombie, bạn càng phải khởi động lại trò chơi sớm, hãy nhớ điều đó khi thiết lập ván tiếp theo!
-
-Hy vọng The Indie Stone sẽ sớm sửa lỗi này để tôi có thể gỡ phần này đi, nhưng trong lúc chờ đợi, đây là cách tốt nhất tôi có thể làm để giảm thiểu nó! Hãy cho tôi biết cảm nhận của bạn.
-
 [img]https://ohhoop.github.io/Quick-Restart/i/qa.png[/img]
+
+Q: Có chạy được với bản build 42.22 không?
+A: Có. Chạy được với cả 42.21 và 42.22.
 
 Q: Mod có hoạt động trong chế độ nhiều người chơi không?
 A: Có, Quick Restart cùng thế giới hoạt động trong chế độ nhiều người chơi. Quick Restart thế giới mới chỉ dành cho chơi đơn và cũng bị tắt khi chia đôi màn hình. (Bạn đâu muốn xóa thế giới mà mọi người khác đang chơi!... Đúng không?)

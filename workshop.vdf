@@ -5,5 +5,5 @@
 	"title"		"Quick Restart [B42.21+]"
 	"contentfolder"		"QuickRestart/Contents"
 	"previewfile"		"images/qr-thumb-512-v3.gif"
-	"changenote"		"4.2.2: Works with build 42.22: challenge restarts work on 42.22, and everything still works on 42.21. At the main menu, a message suggests cleaning up your save files once you have 50 or more, with a Don't show this again box"
+	"changenote"		"4.2.3: Works with build 42.23: restarts and challenge restarts work on 42.23, where the game gives each mod its own storage folder; the files Quick Restart keeps move there, and a file written by an older build is still read until then. Everything still works on 42.21 and 42.22"
 }

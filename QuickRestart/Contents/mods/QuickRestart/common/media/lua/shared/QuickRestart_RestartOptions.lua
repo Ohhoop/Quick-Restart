@@ -1,3 +1,5 @@
+require("QuickRestart_Storage")
+
 QuickRestartRestartOptions = QuickRestartRestartOptions or {}
 
 QuickRestartRestartOptions.KEEP = "keep"
@@ -151,7 +153,7 @@ end
 local function loadServerOptions()
     local fileName = getServerOptionsFileName()
     local ok, parsed = pcall(function()
-        local reader = getFileReader(fileName, false)
+        local reader = QuickRestartStorage.reader(fileName)
         if not reader then
             return nil
         end
@@ -193,7 +195,7 @@ local function saveServerOptions(options)
             content[#content + 1] = category .. "=" .. tostring(options[category]) .. "\n"
         end
 
-        local writer = getFileWriter(fileName, true, false)
+        local writer = QuickRestartStorage.writer(fileName)
         if not writer then
             return false
         end

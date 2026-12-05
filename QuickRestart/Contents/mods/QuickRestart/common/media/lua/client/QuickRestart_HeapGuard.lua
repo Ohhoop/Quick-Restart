@@ -1,3 +1,5 @@
+require("QuickRestart_Storage")
+
 QuickRestartHeapGuard = QuickRestartHeapGuard or {}
 
 local STATE_VERSION = 2
@@ -95,7 +97,7 @@ local function writeState()
 end
 
 local function readLegacyState()
-    local reader = getFileReader(LEGACY_STATE_FILE, false)
+    local reader = QuickRestartStorage.reader(LEGACY_STATE_FILE)
     if not reader then
         return nil
     end
@@ -121,7 +123,7 @@ local function readLegacyState()
 end
 
 local function clearLegacyFile()
-    local writer = getFileWriter(LEGACY_STATE_FILE, true, false)
+    local writer = QuickRestartStorage.writer(LEGACY_STATE_FILE)
     if writer then
         writer:write("")
         writer:close()

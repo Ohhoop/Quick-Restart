@@ -1,3 +1,5 @@
+require("QuickRestart_Storage")
+
 QuickRestartRestartLaunch = QuickRestartRestartLaunch or {}
 
 local function restoreSavedSpawnRegion(data)
@@ -124,7 +126,7 @@ function QuickRestartRestartLaunch.doRestartNewWorld(data, playerIdentifier, san
     QuickRestartPrimedClock.stamp()
 
     local oldFileName = QuickRestartLocalPersistence.getSaveFileNameForPlayer(playerIdentifier)
-    local writer = getFileWriter(oldFileName, true, false)
+    local writer = QuickRestartStorage.writer(oldFileName)
     if writer then
         writer:write("")
         writer:close()

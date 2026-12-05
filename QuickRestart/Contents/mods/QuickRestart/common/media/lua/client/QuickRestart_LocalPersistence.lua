@@ -1,3 +1,5 @@
+require("QuickRestart_Storage")
+
 QuickRestartLocalPersistence = QuickRestartLocalPersistence or {}
 
 local KEY_BLIND_APPLY = "primedBlindApply"
@@ -46,7 +48,7 @@ end
 
 function QuickRestartLocalPersistence.deletePendingDataFile()
     local fileName = QuickRestartLocalPersistence.getSaveFileName()
-    local writer = getFileWriter(fileName, true, false)
+    local writer = QuickRestartStorage.writer(fileName)
     if writer then
         writer:write("")
         writer:close()

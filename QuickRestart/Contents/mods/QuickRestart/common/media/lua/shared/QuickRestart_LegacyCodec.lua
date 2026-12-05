@@ -1,3 +1,5 @@
+require("QuickRestart_Storage")
+
 QuickRestartLegacyCodec = QuickRestartLegacyCodec or {}
 
 local ENCODE_KEY = "QuickRestart_B42_SecretKey_2026"
@@ -175,7 +177,7 @@ function QuickRestartLegacyCodec.writeDataToFile(data, customFileName, sandboxVa
     local fullContent = QuickRestartLegacyCodec.serializeData(data, sandboxVars)
     local encodedContent = QuickRestartLegacyCodec.encodeString(fullContent)
     local fileName = customFileName or QuickRestartLegacyCodec.getGlobalSaveFileName()
-    local savePath = getFileWriter(fileName, true, false)
+    local savePath = QuickRestartStorage.writer(fileName)
     if savePath then
         savePath:write(encodedContent)
         savePath:close()
@@ -186,7 +188,7 @@ end
 
 function QuickRestartLegacyCodec.readDataFromFile(customFileName)
     local fileName = customFileName or QuickRestartLegacyCodec.getGlobalSaveFileName()
-    local dataReader = getFileReader(fileName, false)
+    local dataReader = QuickRestartStorage.reader(fileName)
     if not dataReader then
         return nil
     end

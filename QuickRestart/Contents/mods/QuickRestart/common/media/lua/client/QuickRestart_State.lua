@@ -1,3 +1,5 @@
+require("QuickRestart_Storage")
+
 QuickRestartState = QuickRestartState or {}
 
 local STATE_FILE = "QuickRestart" .. getFileSeparator() .. "State.txt"
@@ -22,7 +24,7 @@ local function load()
     values = {}
     order = {}
 
-    local reader = getFileReader(STATE_FILE, false)
+    local reader = QuickRestartStorage.reader(STATE_FILE)
     if not reader then
         return
     end
@@ -40,7 +42,7 @@ local function load()
 end
 
 local function save()
-    local writer = getFileWriter(STATE_FILE, true, false)
+    local writer = QuickRestartStorage.writer(STATE_FILE)
     if not writer then
         return false
     end

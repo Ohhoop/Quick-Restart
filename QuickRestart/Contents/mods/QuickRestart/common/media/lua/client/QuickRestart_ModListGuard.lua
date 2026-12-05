@@ -1,3 +1,5 @@
+require("QuickRestart_Storage")
+
 QuickRestartModListGuard = QuickRestartModListGuard or {}
 
 local BACKUP_FILE = "QuickRestart" .. getFileSeparator() .. "DefaultModsBackup.txt"
@@ -37,7 +39,7 @@ local function fillArrayList(arrayList, values)
 end
 
 local function writeBackup(backup)
-    local writer = getFileWriter(BACKUP_FILE, true, false)
+    local writer = QuickRestartStorage.writer(BACKUP_FILE)
     if not writer then
         return false
     end
@@ -60,7 +62,7 @@ local function writeBackup(backup)
 end
 
 local function readBackup()
-    local reader = getFileReader(BACKUP_FILE, false)
+    local reader = QuickRestartStorage.reader(BACKUP_FILE)
     if not reader then
         return nil
     end
@@ -93,7 +95,7 @@ local function readBackup()
 end
 
 local function deleteBackup()
-    local writer = getFileWriter(BACKUP_FILE, true, false)
+    local writer = QuickRestartStorage.writer(BACKUP_FILE)
     if writer then
         writer:write("")
         writer:close()

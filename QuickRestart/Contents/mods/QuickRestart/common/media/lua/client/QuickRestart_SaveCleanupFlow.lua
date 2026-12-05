@@ -1,3 +1,5 @@
+require("QuickRestart_SaveCount")
+
 QuickRestartSaveCleanupFlow = QuickRestartSaveCleanupFlow or {}
 
 local SAVE_COUNT_THRESHOLD = 50
@@ -11,7 +13,7 @@ function QuickRestartSaveCleanupFlow.offerCleanup()
         return false
     end
 
-    local saveCount = #getFullSaveDirectoryTable()
+    local saveCount = QuickRestartSaveCount.count()
     if saveCount < SAVE_COUNT_THRESHOLD then
         QuickRestartLog.info("save cleanup notice skipped saves=" .. tostring(saveCount))
         return false

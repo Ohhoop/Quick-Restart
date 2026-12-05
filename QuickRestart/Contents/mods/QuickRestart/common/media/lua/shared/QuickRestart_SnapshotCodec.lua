@@ -1,3 +1,4 @@
+require("QuickRestart_Storage")
 require("QuickRestart_Log")
 
 QuickRestartSnapshotCodec = QuickRestartSnapshotCodec or {}
@@ -408,7 +409,7 @@ function QuickRestartSnapshotCodec.writeDataToFile(data, customFileName, sandbox
     local fullContent = QuickRestartSnapshotCodec.serializeData(data, sandboxVars)
     local encodedContent = QuickRestartSnapshotCodec.encodeString(fullContent)
     local fileName = customFileName or QuickRestartSnapshotCodec.getGlobalSaveFileName()
-    local savePath = getFileWriter(fileName, true, false)
+    local savePath = QuickRestartStorage.writer(fileName)
     if savePath then
         savePath:write(encodedContent)
         savePath:close()
@@ -605,7 +606,7 @@ end
 
 function QuickRestartSnapshotCodec.readDataFromFile(customFileName)
     local fileName = customFileName or QuickRestartSnapshotCodec.getGlobalSaveFileName()
-    local dataReader = getFileReader(fileName, false)
+    local dataReader = QuickRestartStorage.reader(fileName)
     if not dataReader then
         return nil
     end

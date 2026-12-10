@@ -5,5 +5,5 @@
 	"title"		"Quick Restart [B42.21+]"
 	"contentfolder"		"QuickRestart/Contents"
 	"previewfile"		"images/qr-thumb-512-v3.gif"
-	"changenote"		"4.2.3: Works with build 42.23: restarts and challenge restarts work on 42.23, where the game gives each mod its own storage folder; the files Quick Restart keeps move there, and a file written by an older build is still read until then. Everything still works on 42.21 and 42.22"
+	"changenote"		"4.2.4: Keeps up with build 42.23's latest pre-release update, which stopped mods from creating a world, reading the save list and loading spawn regions. Restarts and challenge restarts again create the new world, place you in your saved or random spawn region, and show the save count. Everything still works on 42.21 and 42.22"
 }

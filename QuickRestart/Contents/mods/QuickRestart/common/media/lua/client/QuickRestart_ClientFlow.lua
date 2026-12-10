@@ -1,3 +1,5 @@
+require("QuickRestart_SpawnRegionSource")
+
 QuickRestartClientFlow = QuickRestartClientFlow or {}
 
 local ACTIVE_SNAPSHOT_TIMEOUT_MS = 5000
@@ -511,13 +513,7 @@ local function captureSpawnRegionFromCoords(player)
         pz = 0
     end
 
-    local regions = nil
-    if SpawnRegionMgr and SpawnRegionMgr.getSpawnRegions then
-        local ok, result = pcall(function() return SpawnRegionMgr.getSpawnRegions() end)
-        if ok then
-            regions = result
-        end
-    end
+    local regions = QuickRestartSpawnRegionSource.get()
 
     if type(regions) ~= "table" or #regions == 0 then
         QuickRestartLog.warn("captureSpawnRegionFromCoords aborted: no spawn regions available"

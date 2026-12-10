@@ -2,6 +2,63 @@ require("QuickRestart_Storage")
 
 QuickRestartRestartLaunch = QuickRestartRestartLaunch or {}
 
+--- Registers a one-run listener that reorders the loaded spawn regions so the saved or random region is chosen during world creation.
+local function armSpawnRegionListener(data, savedRegionName, wantRandomSpawn)
+    local chosenName = savedRegionName
+    local resolved = false
+    local listener
+    local cleanup
+
+    listener = function(regions)
+        if type(regions) ~= "table" or #regions == 0 then
+            return
+        end
+
+        if not resolved then
+            resolved = true
+            if wantRandomSpawn then
+                local index = ZombRand(#regions) + 1
+                local region = regions[index]
+                if region and region.name then
+                    chosenName = region.name
+                    if type(data) == "table" then
+                        data.region = chosenName
+                    end
+                end
+            end
+            QuickRestartLog.info("checkPendingRestart spawn region armed"
+                .. " requestedRegion=" .. tostring(savedRegionName)
+                .. " randomSpawn=" .. tostring(wantRandomSpawn)
+                .. " chosenRegion=" .. tostring(chosenName)
+                .. " availableRegions=" .. QuickRestartSpawnRegion.describeRegions(regions))
+        end
+
+        if not chosenName then
+            return
+        end
+
+        for index, region in ipairs(regions) do
+            if region and region.name == chosenName then
+                if index ~= 1 then
+                    regions[1], regions[index] = regions[index], regions[1]
+                end
+                break
+            end
+        end
+
+        getCore():setSelectedMap(tostring(chosenName))
+    end
+
+    cleanup = function()
+        Events.OnSpawnRegionsLoaded.Remove(listener)
+        Events.OnGameStart.Remove(cleanup)
+    end
+
+    Events.OnSpawnRegionsLoaded.Add(listener)
+    Events.OnGameStart.Add(cleanup)
+end
+
+--- Clears the selected spawn region and arms a loader-time listener that applies the saved or random region on a vanilla call stack.
 local function restoreSavedSpawnRegion(data)
     local savedRegionName = type(data) == "table" and type(data.region) == "string" and data.region ~= "" and data.region or nil
     local wantRandomSpawn = false
@@ -14,74 +71,11 @@ local function restoreSavedSpawnRegion(data)
         return nil
     end
 
-    local mapSpawnSelect = nil
-    if MainScreen and MainScreen.instance and MainScreen.instance.mapSpawnSelect then
-        mapSpawnSelect = MainScreen.instance.mapSpawnSelect
-    elseif MapSpawnSelect and MapSpawnSelect.instance then
-        mapSpawnSelect = MapSpawnSelect.instance
+    if MapSpawnSelect and MapSpawnSelect.instance then
+        MapSpawnSelect.instance.selectedRegion = nil
     end
 
-    if not mapSpawnSelect then
-        QuickRestartLog.warn("checkPendingRestart restoreSavedSpawnRegion missing MapSpawnSelect requestedRegion=" .. tostring(savedRegionName))
-        local preparedRegionName = QuickRestartSpawnRegion.prepare({
-            data = data,
-            mapSpawnSelect = nil,
-            sameWorld = false,
-            regionName = savedRegionName,
-        }, nil)
-        local finalRegionName = preparedRegionName or savedRegionName
-        if finalRegionName then
-            setSpawnRegion(finalRegionName)
-            getCore():setSelectedMap(tostring(finalRegionName))
-        end
-        return nil
-    end
-
-    mapSpawnSelect.selectedRegion = nil
-    mapSpawnSelect:fillList()
-
-    local availableRegions = mapSpawnSelect:getSpawnRegions()
-    QuickRestartLog.info("checkPendingRestart restoreSavedSpawnRegion"
-        .. " requestedRegion=" .. tostring(savedRegionName)
-        .. " randomSpawn=" .. tostring(wantRandomSpawn)
-        .. " availableRegions=" .. QuickRestartSpawnRegion.describeRegions(availableRegions))
-
-    local resolution = QuickRestartSpawnRegion.resolve({
-        mapSpawnSelect = mapSpawnSelect,
-        data = data,
-        sameWorld = false,
-        wantRandomSpawn = wantRandomSpawn,
-        availableRegions = availableRegions,
-        randomFallback = true,
-    })
-
-    if wantRandomSpawn then
-        if resolution.source == "random" then
-            QuickRestartLog.info("checkPendingRestart random spawn region selected region=" .. tostring(data.region))
-        elseif resolution.randomFellBack then
-            QuickRestartLog.warn("checkPendingRestart random spawn region unavailable, falling back to saved region")
-        end
-    end
-
-    local selectedRegion = resolution.selectedRegion
-    if resolution.preparedRegionName then
-        QuickRestartLog.info("checkPendingRestart spawn region preparer override"
-            .. " requestedRegion=" .. tostring(resolution.preparedRegionName)
-            .. " applied=" .. tostring(resolution.preparedApplied)
-            .. " finalSelectedRegion=" .. tostring(selectedRegion and selectedRegion.name or nil))
-    end
-
-    if selectedRegion and selectedRegion.name then
-        setSpawnRegion(selectedRegion.name)
-        getCore():setSelectedMap(tostring(selectedRegion.name))
-        QuickRestartLog.info("checkPendingRestart restoreSavedSpawnRegion applied"
-            .. " requestedRegion=" .. tostring(savedRegionName)
-            .. " selectedRegion=" .. tostring(selectedRegion.name)
-            .. " usedDefault=" .. tostring(selectedRegion.name ~= savedRegionName))
-        return selectedRegion
-    end
-
-    QuickRestartLog.warn("checkPendingRestart restoreSavedSpawnRegion failed requestedRegion=" .. tostring(savedRegionName))
+    armSpawnRegionListener(data, savedRegionName, wantRandomSpawn)
     return nil
 end
 
@@ -129,7 +123,33 @@ local function selectVoiceStyle(screen, desc)
     return false
 end
 
---- Starts the new world through the next button of the character creation screen, after giving the screen the name and voice of the descriptor, which the button writes back into it; returns false and abandons the restart when the voice of the descriptor is not in the list.
+--- Makes the engine press the character creation start button on its next tick on a vanilla call stack, then restores the screen fields when the game starts.
+local function armNextButtonAutoClick(screen)
+    screen.javaObject:setVisible(true)
+    screen.onclick = CharacterCreationMain.onOptionMouseDown
+    screen.target = screen
+    screen.internal = "NEXT"
+    screen.enable = true
+    screen.onClickArgs = {}
+    screen.sounds = type(screen.sounds) == "table" and screen.sounds or {}
+    if not screen.sounds.activate then
+        screen.sounds.activate = "UIActivatePlayButton"
+    end
+    screen.update = ISButton.forceClick
+
+    local cleanup
+    cleanup = function()
+        screen.update = nil
+        screen.onclick = nil
+        screen.target = nil
+        screen.internal = nil
+        screen.onClickArgs = nil
+        Events.OnGameStart.Remove(cleanup)
+    end
+    Events.OnGameStart.Add(cleanup)
+end
+
+--- Fills the character creation screen with the saved name and voice and arms the engine to press its start button; returns false and abandons the restart when the voice of the descriptor is not in the list.
 local function launchWorld(saveDataTable, worldName)
     local mainScreen = MainScreen.instance
     local screen = mainScreen.charCreationMain
@@ -146,7 +166,7 @@ local function launchWorld(saveDataTable, worldName)
     getWorld():setWorld(worldName)
     mainScreen.createWorld = true
     QuickRestartLog.info("checkPendingRestart launching through character creation worldName=" .. tostring(worldName))
-    screen:onOptionMouseDown({ internal = "NEXT" })
+    armNextButtonAutoClick(screen)
     return true
 end
 
